@@ -163,4 +163,108 @@
     <nav>
       <a href="#story">My Story</a>
       <a href="#milestones">Milestones</a>
-      <a href="#
+      <a href="#roadmap">Tech Stack</a>
+      <a href="#motivation">Motivation</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- Introduction Section -->
+    <section id="story">
+      <h2>About My IT Journey</h2>
+      <p>Welcome to my personal developer log! My name is <strong>Mark Christian Gonzales</strong>, and I am an IT fresher taking my first steps into software development and information technology. Every expert developer started with a single line of code, and this page marks the beginning of my hands-on journey building real projects from scratch.</p>
+    </section>
+
+    <!-- Journey Milestones -->
+    <section id="milestones">
+      <h2>Key Journey Milestones</h2>
+
+      <div class="milestone">
+        <h3>Step 1: Setting Up on GitHub</h3>
+        <p>Created my first repository and learned how developers store, track, and manage code files online using version control.</p>
+      </div>
+
+      <div class="milestone">
+        <h3>Step 2: Writing My First HTML & CSS Page</h3>
+        <p>Built this blue-themed personal webpage from scratch to master page structure, styling, and browser rendering.</p>
+      </div>
+
+      <div class="milestone">
+        <h3>Step 3: Exploring Logic & Problem Solving</h3>
+        <p>Practicing JavaScript interactivity and preparing to dive into Python, networking fundamentals, and IT troubleshooting.</p>
+      </div>
+    </section>
+
+    <!-- Learning Roadmap Table -->
+    <section id="roadmap">
+      <h2>IT Skills & Learning Roadmap</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Skill / Tool</th>
+            <th>Focus Area</th>
+            <th>Current Progress</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML5 & CSS3</td>
+            <td>Web Structure & Design</td>
+            <td>Practicing Daily</td>
+          </tr>
+          <tr>
+            <td>Git & GitHub</td>
+            <td>Code Hosting & Version Control</td>
+            <td>Active</td>
+          </tr>
+          <tr>
+            <td>JavaScript Basics</td>
+            <td>Interactive Web Features</td>
+            <td>Getting Started</td>
+          </tr>
+          <tr>
+            <td>Python & IT Fundamentals</td>
+            <td>Scripting, Logic & Systems</td>
+            <td>Up Next</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Interactive JavaScript Feature -->
+    <section id="motivation">
+      <h2>Daily Developer Reminder</h2>
+      <div class="quote-box">
+        <p>Click the button below to generate a coding mindset tip for Mark Christian's IT journey:</p>
+        <button onclick="nextQuote()">Show IT Mindset Tip</button>
+        <p id="quote-display">"Consistency beats intensity—write a little code every single day."</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Mark Christian Gonzales • Built on the path to becoming an IT Professional</p>
+  </footer>
+
+  <!-- JavaScript Script to Cycle Through Quotes -->
+  <script>
+    const tips = [
+      "Consistency beats intensity—write a little code every single day.",
+      "Errors are not failures; every bug you fix makes you a stronger IT professional.",
+      "Master the fundamentals first: HTML, logic, networking, and clean problem-solving.",
+      "Keep building projects and pushing them to GitHub—your portfolio speaks louder than words.",
+      "Great job, Mark Christian! Every line of code brings you closer to your IT career."
+    ];
+
+    let currentIndex = 0;
+
+    function nextQuote() {
+      currentIndex = (currentIndex + 1) % tips.length;
+      document.getElementById("quote-display").innerText = '"' + tips[currentIndex] + '"';
+    }
+  </script>
+
+</body>
+</html>
