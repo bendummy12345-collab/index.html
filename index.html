@@ -1,270 +1,1284 @@
-<!DOCTYPE html>
-<html lang="en">
+!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mark Christian Gonzales | IT Journey</title>
-  <style>
-    /* Blue-Themed Color Palette */
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #e0f2fe; /* Soft sky-blue background */
-      color: #0f172a;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-    }
-
-    /* Deep Ocean Blue Header */
-    header {
-      background: linear-gradient(135deg, #1e3a8a, #2563eb);
-      color: #ffffff;
-      padding: 40px 20px;
-      text-align: center;
-      box-shadow: 0 4px 10px rgba(30, 58, 138, 0.2);
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 2.2rem;
-      letter-spacing: 0.5px;
-    }
-
-    header p {
-      margin: 8px 0 20px;
-      color: #bfdbfe;
-      font-size: 1.1rem;
-    }
-
-    nav a {
-      color: #ffffff;
-      background-color: rgba(255, 255, 255, 0.15);
-      padding: 8px 16px;
-      margin: 0 6px;
-      border-radius: 20px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: background-color 0.3s;
-    }
-
-    nav a:hover {
-      background-color: #38bdf8;
-      color: #0f172a;
-    }
-
-    /* Main Content Container */
-    .container {
-      max-width: 850px;
-      margin: 30px auto;
-      background: #ffffff;
-      padding: 30px;
-      border-radius: 12px;
-      border-top: 6px solid #2563eb;
-      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
-    }
-
-    h2 {
-      color: #1d4ed8;
-      border-bottom: 2px solid #dbeafe;
-      padding-bottom: 8px;
-      margin-top: 30px;
-    }
-
-    h2:first-child {
-      margin-top: 0;
-    }
-
-    /* Journey Timeline Cards */
-    .milestone {
-      background-color: #f0f9ff;
-      border-left: 4px solid #0284c7;
-      padding: 15px 20px;
-      margin: 15px 0;
-      border-radius: 0 8px 8px 0;
-    }
-
-    .milestone h3 {
-      margin: 0 0 5px 0;
-      color: #0369a1;
-    }
-
-    /* Skills Table */
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 15px;
-    }
-
-    th, td {
-      border: 1px solid #bfdbfe;
-      padding: 12px;
-      text-align: left;
-    }
-
-    th {
-      background-color: #dbeafe;
-      color: #1e3a8a;
-    }
-
-    tr:nth-child(even) {
-      background-color: #f8fafc;
-    }
-
-    /* Interactive Motivation Box */
-    .quote-box {
-      background-color: #eff6ff;
-      border: 1px solid #93c5fd;
-      padding: 20px;
-      border-radius: 8px;
-      text-align: center;
-      margin-top: 20px;
-    }
-
-    button {
-      background-color: #2563eb;
-      color: #ffffff;
-      border: none;
-      padding: 12px 22px;
-      font-size: 1rem;
-      font-weight: bold;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: background-color 0.2s;
-    }
-
-    button:hover {
-      background-color: #1e40af;
-    }
-
-    #quote-display {
-      margin-top: 15px;
-      font-style: italic;
-      color: #1e3a8a;
-      font-weight: 600;
-    }
-
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 20px;
-      background-color: #1e3a8a;
-      color: #bfdbfe;
-      font-size: 0.9rem;
-      margin-top: 40px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark Christian Gonzales Training | Elite Fitness & Coaching</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#060F1D',
+                            900: '#0A192F',
+                            800: '#112240',
+                            700: '#1D3557',
+                        },
+                        royal: {
+                            600: '#2563EB',
+                            700: '#1D4ED8',
+                        },
+                        skyaccent: {
+                            400: '#38BDF8',
+                            500: '#0EA5E9',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Blue Mesh Gradient Hero Background */
+        .hero-gradient {
+            background: radial-gradient(circle at 15% 25%, rgba(37, 99, 235, 0.35) 0%, transparent 45%),
+                        radial-gradient(circle at 85% 75%, rgba(56, 189, 248, 0.25) 0%, transparent 45%),
+                        linear-gradient(135deg, #060F1D 0%, #0A192F 50%, #112240 100%);
+        }
+        /* Subtle animated glow for CTA buttons */
+        .btn-glow:hover {
+            box-shadow: 0 0 24px rgba(56, 189, 248, 0.45);
+        }
+        /* Scroll reveal animation classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A192F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2563EB;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38BDF8;
+        }
+    </style>
 </head>
-<body>
+<body class="font-sans bg-slate-50 text-slate-900 antialiased overflow-x-hidden">
 
-  <header>
-    <h1>Mark Christian Gonzales</h1>
-    <p>Aspiring IT Professional | Coding & Technology Journey</p>
-    <nav>
-      <a href="#story">My Story</a>
-      <a href="#milestones">Milestones</a>
-      <a href="#roadmap">Tech Stack</a>
-      <a href="#motivation">Motivation</a>
-    </nav>
-  </header>
+    <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-900/95 backdrop-blur-md border-b border-blue-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-royal-600 to-skyaccent-400 flex items-center justify-center shadow-lg shadow-blue-500/30 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-dumbbell text-white text-lg"></i>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-white font-extrabold text-lg tracking-wide">MCG <span class="text-skyaccent-400">TRAINING</span></span>
+                        <span class="block text-[10px] text-blue-200 tracking-widest uppercase">Mark Christian Gonzales</span>
+                    </div>
+                </a>
 
-  <div class="container">
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-blue-100">
+                    <a href="#home" class="hover:text-skyaccent-400 transition-colors">Home</a>
+                    <a href="#about" class="hover:text-skyaccent-400 transition-colors">About</a>
+                    <a href="#programs" class="hover:text-skyaccent-400 transition-colors">Programs</a>
+                    <a href="#schedule" class="hover:text-skyaccent-400 transition-colors">Schedule</a>
+                    <a href="#tools" class="hover:text-skyaccent-400 transition-colors">BMI & Timer</a>
+                    <a href="#testimonials" class="hover:text-skyaccent-400 transition-colors">Testimonials</a>
+                    <a href="#pricing" class="hover:text-skyaccent-400 transition-colors">Pricing</a>
+                    <a href="#contact" class="hover:text-skyaccent-400 transition-colors">Contact</a>
+                </nav>
 
-    <!-- Introduction Section -->
-    <section id="story">
-      <h2>About My IT Journey</h2>
-      <p>Welcome to my personal developer log! My name is <strong>Mark Christian Gonzales</strong>, and I am an IT fresher taking my first steps into software development and information technology. Every expert developer started with a single line of code, and this page marks the beginning of my hands-on journey building real projects from scratch.</p>
+                <!-- Desktop CTA Button -->
+                <div class="hidden lg:flex items-center">
+                    <button onclick="openEnrollModal('Free Trial Consultation')" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-royal-600 to-skyaccent-500 text-white font-semibold text-sm btn-glow transition-all duration-300 hover:scale-105">
+                        Join Now
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-navy-800 text-white hover:bg-royal-600 transition-colors">
+                    <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-blue-500/20 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#home" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">Home</a>
+            <a href="#about" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">About Coach</a>
+            <a href="#programs" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">Programs</a>
+            <a href="#schedule" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">Class Schedule</a>
+            <a href="#tools" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">BMI & Workout Timer</a>
+            <a href="#testimonials" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">Testimonials</a>
+            <a href="#pricing" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">Pricing</a>
+            <a href="#faq" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">FAQ</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-blue-100 hover:bg-navy-800 hover:text-skyaccent-400 font-medium">Contact</a>
+            <button onclick="openEnrollModal('Free Trial Consultation')" class="w-full mt-3 px-5 py-3 rounded-xl bg-gradient-to-r from-royal-600 to-skyaccent-500 text-white font-bold shadow-lg">
+                Join Now
+            </button>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-gradient relative min-h-screen flex flex-col justify-center pt-28 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <!-- Decorative Blue Blur Orbs -->
+        <div class="absolute top-1/4 -left-24 w-96 h-96 bg-royal-600/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 -right-24 w-96 h-96 bg-skyaccent-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto w-full relative z-10 text-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/15 border border-skyaccent-400/30 text-skyaccent-400 text-xs sm:text-sm font-semibold tracking-wide mb-6">
+                <span class="w-2 h-2 rounded-full bg-skyaccent-400 animate-pulse"></span>
+                ELITE PERSONAL TRAINING & ATHLETIC CONDITIONING
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black text-white tracking-tight leading-tight mb-6">
+                MARK CHRISTIAN<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-skyaccent-400 via-blue-400 to-royal-600">
+                    GONZALES TRAINING
+                </span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="max-w-2xl mx-auto text-base sm:text-lg lg:text-xl text-blue-100/90 leading-relaxed mb-10">
+                Build unstoppable strength, transform your physique, and unlock peak athletic performance with science-backed coaching tailored specifically to your goals.
+            </p>
+
+            <!-- Dual CTAs -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+                <a href="#programs" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-royal-600 to-skyaccent-500 text-white font-bold text-base btn-glow transition-all duration-300 hover:scale-105 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-fire"></i> Explore Programs
+                </a>
+                <button onclick="openEnrollModal('7-Day Free Trial')" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-navy-800/80 hover:bg-navy-700 text-white border border-blue-400/30 font-bold text-base transition-all duration-300 hover:scale-105 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-bolt text-skyaccent-400"></i> Start Free Trial
+                </button>
+            </div>
+
+            <!-- Animated Key Stats Bar -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 max-w-5xl mx-auto bg-navy-800/70 backdrop-blur-md border border-blue-400/20 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                <div class="text-center">
+                    <div class="text-3xl sm:text-4xl font-black text-skyaccent-400 mb-1"><span class="stat-counter" data-target="500">0</span>+</div>
+                    <div class="text-xs sm:text-sm text-blue-100 font-medium">Clients Trained</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl sm:text-4xl font-black text-white mb-1"><span class="stat-counter" data-target="10">0</span>+</div>
+                    <div class="text-xs sm:text-sm text-blue-100 font-medium">Years Experience</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl sm:text-4xl font-black text-skyaccent-400 mb-1"><span class="stat-counter" data-target="98">0</span>%</div>
+                    <div class="text-xs sm:text-sm text-blue-100 font-medium">Success Rate</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl sm:text-4xl font-black text-white mb-1">24/7</div>
+                    <div class="text-xs sm:text-sm text-blue-100 font-medium">Coaching Support</div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- Journey Milestones -->
-    <section id="milestones">
-      <h2>Key Journey Milestones</h2>
+    <!-- ==================== ABOUT / COACH PROFILE SECTION ==================== -->
+    <section id="about" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+                <!-- Coach Photo Frame -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md">
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-royal-600 to-skyaccent-400 rounded-3xl opacity-25 blur-lg"></div>
+                        <div class="relative rounded-3xl overflow-hidden border-4 border-royal-600 shadow-2xl bg-navy-900">
+                            <img src="https://placehold.co/600x720/0A192F/38BDF8?text=Coach+Mark+Christian+Gonzales"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/600x720/0A192F/38BDF8?text=MCG+Training';"
+                                 alt="Coach Mark Christian Gonzales"
+                                 class="w-full h-auto object-cover">
+                            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-950 via-navy-900/85 to-transparent p-6 text-white">
+                                <h3 class="text-xl font-bold">Mark Christian Gonzales</h3>
+                                <p class="text-skyaccent-400 text-sm font-medium">Founder & Head Strength Coach</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-      <div class="milestone">
-        <h3>Step 1: Setting Up on GitHub</h3>
-        <p>Created my first repository and learned how developers store, track, and manage code files online using version control.</p>
-      </div>
+                <!-- Coach Bio & Certifications -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-royal-700 font-bold text-xs tracking-wider uppercase">
+                        Meet Your Coach
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 leading-tight">
+                        Dedicated To Helping You Become The <span class="text-royal-600">Strongest Version</span> Of Yourself
+                    </h2>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        With over a decade of hands-on coaching experience, <strong>Mark Christian Gonzales</strong> combines evidence-based strength training, metabolic conditioning, and sustainable nutrition strategies to deliver lasting transformations. Whether you're stepping into the gym for the first time or preparing for competitive athletics, every program is built around your body, lifestyle, and goals.
+                    </p>
+                    <blockquote class="border-l-4 border-royal-600 pl-5 py-2 italic text-navy-800 bg-blue-50/70 rounded-r-xl font-medium">
+                        "Discipline beats motivation every single day. My mission is to give you the blueprint, accountability, and energy to shatter every limit you thought you had."
+                    </blockquote>
 
-      <div class="milestone">
-        <h3>Step 2: Writing My First HTML & CSS Page</h3>
-        <p>Built this blue-themed personal webpage from scratch to master page structure, styling, and browser rendering.</p>
-      </div>
-
-      <div class="milestone">
-        <h3>Step 3: Exploring Logic & Problem Solving</h3>
-        <p>Practicing JavaScript interactivity and preparing to dive into Python, networking fundamentals, and IT troubleshooting.</p>
-      </div>
+                    <!-- Certifications Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-royal-600 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-royal-600/10 text-royal-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-certificate text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Certified Personal Trainer</h4>
+                                <p class="text-xs text-slate-500">NASM / ACE Accredited</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-royal-600 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-royal-600/10 text-royal-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-dumbbell text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Strength & Conditioning</h4>
+                                <p class="text-xs text-slate-500">Athletic Performance Specialist</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-royal-600 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-royal-600/10 text-royal-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-apple-whole text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Certified Nutrition Coach</h4>
+                                <p class="text-xs text-slate-500">Macro & Fat Loss Planning</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-royal-600 transition-colors">
+                            <div class="w-10 h-10 rounded-lg bg-royal-600/10 text-royal-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-heart-pulse text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">CPR / First Aid Certified</h4>
+                                <p class="text-xs text-slate-500">Safe & Supervised Training</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- Learning Roadmap Table -->
-    <section id="roadmap">
-      <h2>IT Skills & Learning Roadmap</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Skill / Tool</th>
-            <th>Focus Area</th>
-            <th>Current Progress</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>HTML5 & CSS3</td>
-            <td>Web Structure & Design</td>
-            <td>Practicing Daily</td>
-          </tr>
-          <tr>
-            <td>Git & GitHub</td>
-            <td>Code Hosting & Version Control</td>
-            <td>Active</td>
-          </tr>
-          <tr>
-            <td>JavaScript Basics</td>
-            <td>Interactive Web Features</td>
-            <td>Getting Started</td>
-          </tr>
-          <tr>
-            <td>Python & IT Fundamentals</td>
-            <td>Scripting, Logic & Systems</td>
-            <td>Up Next</td>
-          </tr>
-        </tbody>
-      </table>
+    <!-- ==================== TRAINING PROGRAMS SECTION ==================== -->
+    <section id="programs" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-royal-700 font-bold text-xs tracking-wider uppercase mb-3">
+                    Training Programs
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 mb-4">
+                    Structured Programs For <span class="text-royal-600">Real Results</span>
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Filter by training focus and choose the program that aligns with your physique and performance goals.
+                </p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12 reveal">
+                <button class="program-filter active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-royal-600 text-white shadow-md" data-filter="all">All Programs</button>
+                <button class="program-filter px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-blue-50 border border-slate-200" data-filter="strength">Strength</button>
+                <button class="program-filter px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-blue-50 border border-slate-200" data-filter="cardio">Cardio & HIIT</button>
+                <button class="program-filter px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-blue-50 border border-slate-200" data-filter="weight-loss">Weight Loss</button>
+                <button class="program-filter px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-blue-50 border border-slate-200" data-filter="athletic">Athletic Performance</button>
+            </div>
+
+            <!-- Programs Grid -->
+            <div id="programs-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Populated dynamically via JavaScript -->
+            </div>
+        </div>
     </section>
 
-    <!-- Interactive JavaScript Feature -->
-    <section id="motivation">
-      <h2>Daily Developer Reminder</h2>
-      <div class="quote-box">
-        <p>Click the button below to generate a coding mindset tip for Mark Christian's IT journey:</p>
-        <button onclick="nextQuote()">Show IT Mindset Tip</button>
-        <p id="quote-display">"Consistency beats intensity—write a little code every single day."</p>
-      </div>
+    <!-- ==================== INTERACTIVE WEEKLY SCHEDULE ==================== -->
+    <section id="schedule" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-blue-500/20 text-skyaccent-400 font-bold text-xs tracking-wider uppercase mb-3">
+                    Weekly Timetable
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4">
+                    Interactive <span class="text-skyaccent-400">Class Schedule</span>
+                </h2>
+                <p class="text-blue-100/80 text-base sm:text-lg">
+                    Filter by day of the week and reserve your spot in one click.
+                </p>
+            </div>
+
+            <!-- Day Filter Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-10 reveal" id="schedule-days">
+                <button data-day="All" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-royal-600 text-white transition-all">All Days</button>
+                <button data-day="Mon" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all">Mon</button>
+                <button data-day="Tue" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all">Tue</button>
+                <button data-day="Wed" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all">Wed</button>
+                <button data-day="Thu" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all">Thu</button>
+                <button data-day="Fri" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all">Fri</button>
+                <button data-day="Sat" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all">Sat</button>
+                <button data-day="Sun" class="day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all">Sun</button>
+            </div>
+
+            <!-- Schedule List Container -->
+            <div id="schedule-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Populated dynamically via JavaScript -->
+            </div>
+        </div>
     </section>
 
-  </div>
+    <!-- ==================== INTERACTIVE TOOLS (BMI & TIMER) ==================== -->
+    <section id="tools" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-royal-700 font-bold text-xs tracking-wider uppercase mb-3">
+                    Fitness Utilities
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 mb-4">
+                    Interactive <span class="text-royal-600">Training Tools</span>
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Calculate your BMI and daily calorie needs or time your rest intervals right here.
+                </p>
+            </div>
 
-  <footer>
-    <p>© 2026 Mark Christian Gonzales • Built on the path to becoming an IT Professional</p>
-  </footer>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
+                <!-- BMI & Daily Calorie Calculator Card -->
+                <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-lg">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 rounded-2xl bg-royal-600 text-white flex items-center justify-center shadow-md">
+                            <i class="fa-solid fa-calculator text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy-900">BMI & Calorie Calculator</h3>
+                            <p class="text-xs text-slate-500">Mifflin-St Jeor Formula (TDEE)</p>
+                        </div>
+                    </div>
 
-  <!-- JavaScript Script to Cycle Through Quotes -->
-  <script>
-    const tips = [
-      "Consistency beats intensity—write a little code every single day.",
-      "Errors are not failures; every bug you fix makes you a stronger IT professional.",
-      "Master the fundamentals first: HTML, logic, networking, and clean problem-solving.",
-      "Keep building projects and pushing them to GitHub—your portfolio speaks louder than words.",
-      "Great job, Mark Christian! Every line of code brings you closer to your IT career."
-    ];
+                    <form id="bmi-form" class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Age (Years)</label>
+                                <input type="number" id="calc-age" value="25" min="12" max="100" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 focus:border-royal-600 outline-none bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Gender</label>
+                                <select id="calc-gender" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 focus:border-royal-600 outline-none bg-white">
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                        </div>
 
-    let currentIndex = 0;
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Weight (kg)</label>
+                                <input type="number" id="calc-weight" value="72" min="25" max="250" step="0.1" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 focus:border-royal-600 outline-none bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Height (cm)</label>
+                                <input type="number" id="calc-height" value="175" min="100" max="250" step="0.1" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 focus:border-royal-600 outline-none bg-white">
+                            </div>
+                        </div>
 
-    function nextQuote() {
-      currentIndex = (currentIndex + 1) % tips.length;
-      document.getElementById("quote-display").innerText = '"' + tips[currentIndex] + '"';
-    }
-  </script>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Activity Level</label>
+                            <select id="calc-activity" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 focus:border-royal-600 outline-none bg-white">
+                                <option value="1.2">Sedentary (Little to no exercise)</option>
+                                <option value="1.375">Lightly Active (1–3 days/week)</option>
+                                <option value="1.55" selected>Moderately Active (3–5 days/week)</option>
+                                <option value="1.725">Very Active (6–7 days/week)</option>
+                                <option value="1.9">Extra Active (Athlete / Physical job)</option>
+                            </select>
+                        </div>
 
+                        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-royal-600 to-skyaccent-500 text-white font-bold shadow-md hover:opacity-95 transition-all">
+                            Calculate Results
+                        </button>
+                    </form>
+
+                    <!-- Calculator Output -->
+                    <div id="bmi-result" class="mt-6 p-5 rounded-2xl bg-navy-900 text-white">
+                        <div class="flex items-center justify-between mb-3">
+                            <div>
+                                <p class="text-xs text-blue-200 uppercase tracking-wider">Your BMI</p>
+                                <p id="bmi-value" class="text-3xl font-black text-skyaccent-400">23.5</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-xs text-blue-200 uppercase tracking-wider">Category</p>
+                                <p id="bmi-category" class="text-lg font-bold text-white">Normal Weight</p>
+                            </div>
+                        </div>
+                        <!-- Visual Blue Progress Gauge -->
+                        <div class="w-full h-3 bg-navy-800 rounded-full overflow-hidden mb-4">
+                            <div id="bmi-bar" class="h-full bg-gradient-to-r from-skyaccent-400 to-royal-600 rounded-full transition-all duration-500" style="width: 48%;"></div>
+                        </div>
+                        <div class="pt-3 border-t border-blue-500/20 flex items-center justify-between">
+                            <span class="text-sm text-blue-100">Maintenance Calories (TDEE):</span>
+                            <span id="tdee-value" class="text-xl font-extrabold text-skyaccent-400">2,625 kcal/day</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workout Timer / Stopwatch Card -->
+                <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col justify-between border border-blue-500/20">
+                    <div>
+                        <div class="flex items-center gap-3 mb-8">
+                            <div class="w-12 h-12 rounded-2xl bg-skyaccent-400/20 text-skyaccent-400 flex items-center justify-center">
+                                <i class="fa-solid fa-stopwatch text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold">Workout Timer & Stopwatch</h3>
+                                <p class="text-xs text-blue-200">Track sets, HIIT intervals, and rest periods</p>
+                            </div>
+                        </div>
+
+                        <!-- Digital Time Display -->
+                        <div class="text-center py-8 px-4 rounded-2xl bg-navy-950/70 border border-blue-500/20 mb-6">
+                            <div id="stopwatch-display" class="text-5xl sm:text-6xl font-black tracking-wider text-skyaccent-400 font-mono">
+                                00:00:00
+                            </div>
+                            <p class="text-xs text-blue-300 mt-2 uppercase tracking-widest">Hours : Minutes : Seconds</p>
+                        </div>
+
+                        <!-- Timer Controls -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+                            <button id="timer-start" class="py-3 px-4 rounded-xl bg-royal-600 hover:bg-royal-700 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-play"></i> Start
+                            </button>
+                            <button id="timer-pause" class="py-3 px-4 rounded-xl bg-navy-700 hover:bg-navy-800 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-pause"></i> Pause
+                            </button>
+                            <button id="timer-lap" class="py-3 px-4 rounded-xl bg-skyaccent-500/20 text-skyaccent-400 border border-skyaccent-400/30 hover:bg-skyaccent-500/30 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-flag"></i> Lap
+                            </button>
+                            <button id="timer-reset" class="py-3 px-4 rounded-xl bg-red-500/20 text-red-300 border border-red-400/30 hover:bg-red-500/30 font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-rotate-left"></i> Reset
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Recorded Laps -->
+                    <div class="bg-navy-800/80 rounded-2xl p-4 border border-blue-500/15">
+                        <div class="flex items-center justify-between mb-2">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-blue-200">Recorded Laps</h4>
+                            <span id="lap-count" class="text-xs text-skyaccent-400 font-semibold">0 laps</span>
+                        </div>
+                        <ul id="lap-list" class="max-h-36 overflow-y-auto space-y-1.5 text-sm font-mono text-blue-100">
+                            <li class="text-xs text-blue-300/70 italic text-center py-3">Press "Lap" while running to log splits.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS & TRANSFORMATIONS ==================== -->
+    <section id="testimonials" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-royal-700 font-bold text-xs tracking-wider uppercase mb-3">
+                    Success Stories
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 mb-4">
+                    Real Clients. <span class="text-royal-600">Real Transformations.</span>
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg">
+                    Hear from dedicated members who committed to the process with Mark Christian Gonzales Training.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
+                <!-- Testimonial Card 1 -->
+                <div class="bg-white rounded-3xl p-7 shadow-lg border border-slate-200 hover:border-royal-600 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            "Coach Mark completely changed my relationship with training and food. In just 16 weeks, I dropped 14 kg of fat while actually getting stronger on every compound lift!"
+                        </p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between bg-blue-50 rounded-xl p-3 mb-4 text-xs font-bold text-royal-700">
+                            <span>Before: 92 kg</span>
+                            <i class="fa-solid fa-arrow-right text-skyaccent-500"></i>
+                            <span>After: 78 kg (-14 kg)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-full bg-royal-600 text-white font-bold flex items-center justify-center">JD</div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Joshua Dela Cruz</h4>
+                                <p class="text-xs text-slate-500">Weight Loss Program</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card 2 -->
+                <div class="bg-white rounded-3xl p-7 shadow-lg border border-slate-200 hover:border-royal-600 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            "The Athletic Performance program took my vertical jump and sprint speed to a whole new level. Coach Mark watches every rep and pushes you with relentless positive energy."
+                        </p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between bg-blue-50 rounded-xl p-3 mb-4 text-xs font-bold text-royal-700">
+                            <span>Bench: +25 kg</span>
+                            <i class="fa-solid fa-bolt text-skyaccent-500"></i>
+                            <span>Vertical: +5 inches</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-full bg-navy-900 text-skyaccent-400 font-bold flex items-center justify-center">MR</div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Miguel Reyes</h4>
+                                <p class="text-xs text-slate-500">Varsity Basketball Athlete</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card 3 -->
+                <div class="bg-white rounded-3xl p-7 shadow-lg border border-slate-200 hover:border-royal-600 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            "As a busy professional, I needed a realistic plan. The online check-ins and flexible 30-minute HIIT sessions helped me tone up and finally feel confident every day."
+                        </p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between bg-blue-50 rounded-xl p-3 mb-4 text-xs font-bold text-royal-700">
+                            <span>Body Fat: -7%</span>
+                            <i class="fa-solid fa-heart text-skyaccent-500"></i>
+                            <span>Energy: 10/10</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-full bg-skyaccent-500 text-white font-bold flex items-center justify-center">AS</div>
+                            <div>
+                                <h4 class="font-bold text-navy-900 text-sm">Andrea Santos</h4>
+                                <p class="text-xs text-slate-500">Online Hybrid Coaching</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRICING / MEMBERSHIP PLANS ==================== -->
+    <section id="pricing" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-royal-700 font-bold text-xs tracking-wider uppercase mb-3">
+                    Membership Plans
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 mb-4">
+                    Invest In Your <span class="text-royal-600">Strongest Self</span>
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg mb-8">
+                    Transparent pricing with no hidden fees. Switch to annual billing and save 20%.
+                </p>
+
+                <!-- Monthly / Annual Toggle -->
+                <div class="inline-flex items-center gap-3 bg-slate-100 p-1.5 rounded-2xl border border-slate-200">
+                    <button id="bill-monthly" class="px-5 py-2 rounded-xl text-sm font-bold bg-royal-600 text-white shadow transition-all">Monthly</button>
+                    <button id="bill-annual" class="px-5 py-2 rounded-xl text-sm font-bold text-slate-600 hover:text-navy-900 transition-all">
+                        Annual <span class="ml-1 text-[11px] px-2 py-0.5 rounded-full bg-skyaccent-400/25 text-royal-700">Save 20%</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch reveal">
+                <!-- Plan 1: Starter -->
+                <div class="rounded-3xl border border-slate-200 bg-slate-50 p-8 flex flex-col justify-between hover:shadow-xl transition-all">
+                    <div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Starter</h3>
+                        <p class="text-sm text-slate-500 mb-6">Perfect for building consistency</p>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-black text-navy-900 price-amount" data-monthly="₱1,999" data-annual="₱1,599">₱1,999</span>
+                            <span class="text-slate-500 text-sm">/month</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> 3x Weekly Group Training Sessions</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> Structured Workout App Access</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> Basic Nutrition Guidelines</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> Monthly Progress Weigh-In</li>
+                        </ul>
+                    </div>
+                    <button onclick="openEnrollModal('Starter Membership')" class="w-full py-3.5 rounded-xl bg-white border-2 border-royal-600 text-royal-600 font-bold hover:bg-royal-600 hover:text-white transition-all">
+                        Choose Starter
+                    </button>
+                </div>
+
+                <!-- Plan 2: Pro Athlete (Popular) -->
+                <div class="rounded-3xl bg-navy-900 text-white p-8 flex flex-col justify-between shadow-2xl border-2 border-skyaccent-400 relative lg:-translate-y-3">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-royal-600 to-skyaccent-400 text-white text-xs font-extrabold tracking-wider uppercase shadow-md">
+                        Most Popular
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Pro Athlete</h3>
+                        <p class="text-sm text-blue-200 mb-6">Complete training & macro coaching</p>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-black text-skyaccent-400 price-amount" data-monthly="₱3,499" data-annual="₱2,799">₱3,499</span>
+                            <span class="text-blue-200 text-sm">/month</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-blue-100 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-skyaccent-400"></i> Unlimited Group Training Classes</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-skyaccent-400"></i> Custom Meal & Macro Plan</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-skyaccent-400"></i> Bi-Weekly Form Check Videos</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-skyaccent-400"></i> Priority Chat Support with Coach</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-skyaccent-400"></i> Body Composition Tracking</li>
+                        </ul>
+                    </div>
+                    <button onclick="openEnrollModal('Pro Athlete Membership')" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-royal-600 to-skyaccent-500 text-white font-bold btn-glow hover:scale-[1.02] transition-all">
+                        Choose Pro Athlete
+                    </button>
+                </div>
+
+                <!-- Plan 3: Elite 1-on-1 Coaching -->
+                <div class="rounded-3xl border border-slate-200 bg-slate-50 p-8 flex flex-col justify-between hover:shadow-xl transition-all">
+                    <div>
+                        <h3 class="text-xl font-bold text-navy-900 mb-1">Elite 1-on-1 Coaching</h3>
+                        <p class="text-sm text-slate-500 mb-6">Maximum results with direct mentorship</p>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-black text-navy-900 price-amount" data-monthly="₱6,999" data-annual="₱5,599">₱6,999</span>
+                            <span class="text-slate-500 text-sm">/month</span>
+                        </div>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> Dedicated 1-on-1 In-Person or Live Sessions</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> 100% Personalized Periodized Program</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> Weekly 1-on-1 Strategy Calls</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-check text-royal-600"></i> 24/7 Direct WhatsApp / Messenger Access</li>
+                        </ul>
+                    </div>
+                    <button onclick="openEnrollModal('Elite 1-on-1 Coaching')" class="w-full py-3.5 rounded-xl bg-navy-900 text-white font-bold hover:bg-royal-600 transition-all">
+                        Apply For Elite
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ ACCORDION SECTION ==================== -->
+    <section id="faq" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-slate-100">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12 reveal">
+                <div class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-royal-700 font-bold text-xs tracking-wider uppercase mb-3">
+                    FAQ
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mb-4">
+                    Frequently Asked <span class="text-royal-600">Questions</span>
+                </h2>
+            </div>
+
+            <div class="space-y-4 reveal" id="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-blue-50/50 transition-colors">
+                        <span>Do I need prior gym experience to join?</span>
+                        <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed">
+                        Not at all! Every program is scaled to your current fitness level. Coach Mark teaches proper form, breathing mechanics, and safe progression from day one so beginners feel confident immediately.
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-blue-50/50 transition-colors">
+                        <span>Are meal plans and nutrition coaching included?</span>
+                        <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed">
+                        Yes! Starter members receive foundational nutrition guidelines, while Pro Athlete and Elite 1-on-1 members receive fully customized calorie and macronutrient plans designed around foods you actually enjoy eating.
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-blue-50/50 transition-colors">
+                        <span>Can I train online if I don't live nearby?</span>
+                        <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed">
+                        Absolutely. Many of our clients train remotely from anywhere in the Philippines and abroad. You'll receive video demonstrations, weekly check-ins, form critiques, and direct messaging support.
+                    </div>
+                </div>
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                    <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-blue-50/50 transition-colors">
+                        <span>Can I pause or cancel my membership?</span>
+                        <i class="fa-solid fa-chevron-down text-royal-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-slate-600 text-sm leading-relaxed">
+                        Yes, we offer flexible membership management. Simply reach out at least 7 days before your next billing cycle to pause for travel or adjust your plan with no hassle.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT & REGISTRATION SECTION ==================== -->
+    <section id="contact" class="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 reveal">
+                <!-- Contact Info -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div>
+                        <div class="inline-block px-3.5 py-1 rounded-full bg-blue-500/20 text-skyaccent-400 font-bold text-xs tracking-wider uppercase mb-3">
+                            Get In Touch
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">
+                            Ready To Start Your <span class="text-skyaccent-400">Transformation?</span>
+                        </h2>
+                        <p class="text-blue-100/80 leading-relaxed">
+                            Send a message directly to Coach Mark Christian Gonzales to book your free consultation or ask about any training program.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/80 border border-blue-500/20">
+                            <div class="w-11 h-11 rounded-xl bg-royal-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-blue-200 uppercase">Email</p>
+                                <p class="font-semibold">coach@mcgtraining.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/80 border border-blue-500/20">
+                            <div class="w-11 h-11 rounded-xl bg-royal-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-blue-200 uppercase">Phone / Viber / WhatsApp</p>
+                                <p class="font-semibold">+63 917 123 4567</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/80 border border-blue-500/20">
+                            <div class="w-11 h-11 rounded-xl bg-royal-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-blue-200 uppercase">Training Hub</p>
+                                <p class="font-semibold">Bataan, Philippines & Online Worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="flex items-center gap-3">
+                        <a href="#" aria-label="Facebook" class="w-11 h-11 rounded-xl bg-navy-800 hover:bg-royal-600 flex items-center justify-center transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram" class="w-11 h-11 rounded-xl bg-navy-800 hover:bg-royal-600 flex items-center justify-center transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok" class="w-11 h-11 rounded-xl bg-navy-800 hover:bg-royal-600 flex items-center justify-center transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#" aria-label="YouTube" class="w-11 h-11 rounded-xl bg-navy-800 hover:bg-royal-600 flex items-center justify-center transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:col-span-7 bg-navy-800/70 border border-blue-500/20 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                    <h3 class="text-2xl font-bold mb-6">Send Coach Mark a Message</h3>
+                    <form id="contact-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-bold text-blue-200 uppercase mb-1.5">Full Name</label>
+                                <input type="text" required placeholder="Juan Dela Cruz" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-blue-400/25 text-white placeholder-blue-300/40 focus:ring-2 focus:ring-skyaccent-400 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-blue-200 uppercase mb-1.5">Email Address</label>
+                                <input type="email" required placeholder="juan@email.com" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-blue-400/25 text-white placeholder-blue-300/40 focus:ring-2 focus:ring-skyaccent-400 outline-none">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-xs font-bold text-blue-200 uppercase mb-1.5">Phone Number</label>
+                                <input type="tel" placeholder="+63 9XX XXX XXXX" class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-blue-400/25 text-white placeholder-blue-300/40 focus:ring-2 focus:ring-skyaccent-400 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-blue-200 uppercase mb-1.5">Primary Goal</label>
+                                <select class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-blue-400/25 text-white focus:ring-2 focus:ring-skyaccent-400 outline-none">
+                                    <option>Weight Loss & Toning</option>
+                                    <option>Muscle & Strength Building</option>
+                                    <option>Athletic Performance</option>
+                                    <option>1-on-1 Personal Training</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-blue-200 uppercase mb-1.5">Message</label>
+                            <textarea rows="4" required placeholder="Tell Coach Mark about your fitness goals and schedule..." class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-blue-400/25 text-white placeholder-blue-300/40 focus:ring-2 focus:ring-skyaccent-400 outline-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-royal-600 to-skyaccent-500 text-white font-bold text-base btn-glow hover:scale-[1.01] transition-all">
+                            <i class="fa-solid fa-paper-plane mr-2"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-navy-950 text-blue-200/80 border-t border-blue-500/20 pt-14 pb-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-blue-500/15">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-royal-600 to-skyaccent-400 flex items-center justify-center">
+                            <i class="fa-solid fa-dumbbell text-white"></i>
+                        </div>
+                        <span class="text-white font-extrabold text-lg">MCG <span class="text-skyaccent-400">TRAINING</span></span>
+                    </div>
+                    <p class="text-sm leading-relaxed text-blue-200/70">
+                        Empowering athletes and everyday champions through discipline, science-backed training, and unwavering coaching support.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-skyaccent-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-skyaccent-400 transition-colors">About Coach Mark</a></li>
+                        <li><a href="#programs" class="hover:text-skyaccent-400 transition-colors">Training Programs</a></li>
+                        <li><a href="#schedule" class="hover:text-skyaccent-400 transition-colors">Weekly Schedule</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#tools" class="hover:text-skyaccent-400 transition-colors">BMI Calculator</a></li>
+                        <li><a href="#tools" class="hover:text-skyaccent-400 transition-colors">Workout Timer</a></li>
+                        <li><a href="#pricing" class="hover:text-skyaccent-400 transition-colors">Membership Plans</a></li>
+                        <li><a href="#faq" class="hover:text-skyaccent-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Weekly Fitness Tips</h4>
+                    <p class="text-xs text-blue-200/70 mb-3">Get free workouts & nutrition tips straight to your inbox.</p>
+                    <form id="newsletter-form" class="flex gap-2">
+                        <input type="email" required placeholder="Your email" class="w-full px-3 py-2 rounded-xl bg-navy-900 border border-blue-500/30 text-white text-sm outline-none focus:border-skyaccent-400">
+                        <button type="submit" class="px-4 py-2 rounded-xl bg-royal-600 hover:bg-skyaccent-500 text-white font-bold text-sm transition-colors">Go</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+                <p>© 2026 Mark Christian Gonzales Training. All rights reserved.</p>
+                <a href="#home" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-navy-800 hover:bg-royal-600 text-white font-semibold transition-colors">
+                    <i class="fa-solid fa-arrow-up"></i> Back to Top
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== ENROLLMENT MODAL ==================== -->
+    <div id="enroll-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/80 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative animate-fade-in">
+            <button id="close-modal" aria-label="Close Modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="w-12 h-12 rounded-2xl bg-royal-600/10 text-royal-600 flex items-center justify-center mb-4">
+                <i class="fa-solid fa-bolt text-xl"></i>
+            </div>
+            <h3 class="text-2xl font-extrabold text-navy-900 mb-1">Reserve Your Spot</h3>
+            <p id="modal-program-name" class="text-sm font-semibold text-royal-600 mb-5">Program Name</p>
+            <form id="modal-form" class="space-y-4">
+                <input type="text" required placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 outline-none text-sm">
+                <input type="email" required placeholder="Your Email Address" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 outline-none text-sm">
+                <input type="tel" required placeholder="Phone / WhatsApp Number" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-royal-600 outline-none text-sm">
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-royal-600 to-skyaccent-500 text-white font-bold shadow-lg hover:opacity-95 transition-all">
+                    Confirm Enrollment Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 bg-navy-900 text-white border border-skyaccent-400/50 px-5 py-3.5 rounded-2xl shadow-2xl">
+        <i class="fa-solid fa-circle-check text-skyaccent-400 text-lg"></i>
+        <span id="toast-message" class="text-sm font-semibold">Action completed!</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            /* ---------- 1. MOBILE MENU TOGGLE ---------- */
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.toggle('hidden');
+                mobileMenuIcon.className = isHidden ? 'fa-solid fa-bars text-xl' : 'fa-solid fa-xmark text-xl';
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuIcon.className = 'fa-solid fa-bars text-xl';
+                });
+            });
+
+            /* ---------- 2. TOAST HELPER ---------- */
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            let toastTimer;
+
+            window.showToast = function (msg) {
+                toastMessage.textContent = msg;
+                toast.classList.remove('hidden');
+                toast.classList.add('flex');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    toast.classList.add('hidden');
+                    toast.classList.remove('flex');
+                }, 3500);
+            };
+
+            /* ---------- 3. ENROLLMENT MODAL ---------- */
+            const modal = document.getElementById('enroll-modal');
+            const modalProgramName = document.getElementById('modal-program-name');
+            const closeModalBtn = document.getElementById('close-modal');
+
+            window.openEnrollModal = function (programName) {
+                modalProgramName.textContent = programName;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            };
+
+            closeModalBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            });
+
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }
+            });
+
+            document.getElementById('modal-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                e.target.reset();
+                showToast('Enrollment request sent! Coach Mark will contact you soon.');
+            });
+
+            /* ---------- 4. HERO STAT COUNTERS ---------- */
+            const counters = document.querySelectorAll('.stat-counter');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const step = Math.max(1, Math.ceil(target / 60));
+                let current = 0;
+                const update = () => {
+                    current += step;
+                    if (current >= target) {
+                        counter.textContent = target;
+                    } else {
+                        counter.textContent = current;
+                        requestAnimationFrame(update);
+                    }
+                };
+                update();
+            });
+
+            /* ---------- 5. PROGRAMS DATA & FILTERING ---------- */
+            const programs = [
+                {
+                    title: 'Hypertrophy & Strength Blueprint',
+                    category: 'strength',
+                    badge: 'Strength',
+                    duration: '12 Weeks',
+                    intensity: 'High',
+                    price: '₱3,499/mo',
+                    features: ['Progressive overload splits', 'Compound lift mastery', 'Form review videos', 'Strength tracking sheet']
+                },
+                {
+                    title: 'SHRED HIIT & Conditioning',
+                    category: 'cardio',
+                    badge: 'Cardio & HIIT',
+                    duration: '8 Weeks',
+                    intensity: 'Very High',
+                    price: '₱2,499/mo',
+                    features: ['Metabolic conditioning circuits', 'Stamina & VO2 max boost', 'Zero-equipment home options', 'Weekly sweat challenges']
+                },
+                {
+                    title: 'Total Fat Loss Transformation',
+                    category: 'weight-loss',
+                    badge: 'Weight Loss',
+                    duration: '16 Weeks',
+                    intensity: 'Moderate–High',
+                    price: '₱3,999/mo',
+                    features: ['Customized calorie deficit plan', 'Full-body fat-burn workouts', 'Weekly accountability check-ins', 'Sustainable habit coaching']
+                },
+                {
+                    title: 'Explosive Athlete Prep',
+                    category: 'athletic',
+                    badge: 'Athletic',
+                    duration: '10 Weeks',
+                    intensity: 'Elite',
+                    price: '₱4,499/mo',
+                    features: ['Speed, agility & plyometrics', 'Vertical jump programming', 'Injury prevention mobility', 'Sport-specific conditioning']
+                },
+                {
+                    title: 'Powerbuilding Essentials',
+                    category: 'strength',
+                    badge: 'Strength',
+                    duration: '12 Weeks',
+                    intensity: 'High',
+                    price: '₱3,299/mo',
+                    features: ['Squat, Bench & Deadlift focus', 'Accessory muscle hypertrophy', 'RPE-based autoregulation', 'Deload week protocols']
+                },
+                {
+                    title: 'Core & Lean Sculpt',
+                    category: 'weight-loss',
+                    badge: 'Weight Loss',
+                    duration: '6 Weeks',
+                    intensity: 'Moderate',
+                    price: '₱1,999/mo',
+                    features: ['Targeted core stability work', 'Low-impact cardio finishers', 'Simple meal prep guide', 'Beginner-friendly pacing']
+                }
+            ];
+
+            const programsGrid = document.getElementById('programs-grid');
+            const filterBtns = document.querySelectorAll('.program-filter');
+
+            function renderPrograms(filter = 'all') {
+                const filtered = filter === 'all' ? programs : programs.filter(p => p.category === filter);
+                programsGrid.innerHTML = filtered.map(p => `
+                    <div class="bg-white rounded-3xl p-7 shadow-lg border border-slate-200 hover:border-royal-600 hover:-translate-y-1 transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-full bg-blue-100 text-royal-700 text-xs font-bold">${p.badge}</span>
+                                <span class="text-xs font-semibold text-slate-500"><i class="fa-regular fa-clock mr-1"></i>${p.duration}</span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-navy-900 mb-2">${p.title}</h3>
+                            <p class="text-xs font-bold text-skyaccent-500 uppercase tracking-wider mb-4">Intensity: ${p.intensity}</p>
+                            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+                                ${p.features.map(f => `<li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-royal-600 text-xs"></i>${f}</li>`).join('')}
+                            </ul>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <div>
+                                <span class="block text-[10px] uppercase text-slate-400 font-bold">Starting at</span>
+                                <span class="text-lg font-black text-navy-900">${p.price}</span>
+                            </div>
+                            <button onclick="openEnrollModal('${p.title}')" class="px-5 py-2.5 rounded-xl bg-royal-600 hover:bg-navy-900 text-white font-bold text-sm transition-colors">
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            renderPrograms();
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => {
+                        b.className = 'program-filter px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-blue-50 border border-slate-200';
+                    });
+                    btn.className = 'program-filter active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-royal-600 text-white shadow-md';
+                    renderPrograms(btn.dataset.filter);
+                });
+            });
+
+            /* ---------- 6. WEEKLY SCHEDULE DATA & FILTERING ---------- */
+            const scheduleData = [
+                { day: 'Mon', time: '6:00 AM – 7:00 AM', name: 'Upper Body Strength', intensity: 'High', coach: 'Coach Mark' },
+                { day: 'Mon', time: '6:00 PM – 7:00 PM', name: 'HIIT Fat Burn', intensity: 'Very High', coach: 'Coach Mark' },
+                { day: 'Tue', time: '7:00 AM – 8:00 AM', name: 'Core & Mobility Flow', intensity: 'Moderate', coach: 'Coach Mark' },
+                { day: 'Wed', time: '6:00 AM – 7:00 AM', name: 'Lower Body Power', intensity: 'High', coach: 'Coach Mark' },
+                { day: 'Thu', time: '6:00 PM – 7:00 PM', name: 'Athletic Agility & Speed', intensity: 'Elite', coach: 'Coach Mark' },
+                { day: 'Fri', time: '6:00 AM – 7:00 AM', name: 'Full Body Conditioning', intensity: 'High', coach: 'Coach Mark' },
+                { day: 'Sat', time: '8:00 AM – 9:30 AM', name: 'Weekend Team Bootcamp', intensity: 'Very High', coach: 'Coach Mark' },
+                { day: 'Sun', time: '9:00 AM – 10:00 AM', name: 'Active Recovery & Stretch', intensity: 'Low', coach: 'Coach Mark' }
+            ];
+
+            const scheduleContainer = document.getElementById('schedule-container');
+            const dayButtons = document.querySelectorAll('.day-btn');
+
+            function renderSchedule(day = 'All') {
+                const items = day === 'All' ? scheduleData : scheduleData.filter(s => s.day === day);
+                scheduleContainer.innerHTML = items.map(s => `
+                    <div class="bg-navy-800/80 border border-blue-500/20 rounded-2xl p-5 flex flex-col justify-between hover:border-skyaccent-400/50 transition-all">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3 py-1 rounded-lg bg-royal-600/30 text-skyaccent-400 text-xs font-extrabold uppercase">${s.day}</span>
+                                <span class="text-xs px-2.5 py-0.5 rounded-full bg-navy-900 border border-blue-400/20 text-blue-100">${s.intensity}</span>
+                            </div>
+                            <h4 class="text-lg font-bold text-white mb-1">${s.name}</h4>
+                            <p class="text-sm text-blue-200/80 mb-4"><i class="fa-regular fa-clock mr-1.5 text-skyaccent-400"></i>${s.time}</p>
+                        </div>
+                        <button onclick="showToast('Spot booked for ${s.name} (${s.day} • ${s.time})!')" class="w-full py-2.5 rounded-xl bg-royal-600 hover:bg-skyaccent-500 text-white font-bold text-sm transition-colors">
+                            Book Spot
+                        </button>
+                    </div>
+                `).join('');
+            }
+
+            renderSchedule();
+
+            dayButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    dayButtons.forEach(b => {
+                        b.className = 'day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-blue-100 hover:bg-navy-700 transition-all';
+                    });
+                    btn.className = 'day-btn px-4 py-2 rounded-xl text-sm font-semibold bg-royal-600 text-white transition-all';
+                    renderSchedule(btn.dataset.day);
+                });
+            });
+
+            /* ---------- 7. BMI & CALORIE CALCULATOR ---------- */
+            const bmiForm = document.getElementById('bmi-form');
+            bmiForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const age = parseFloat(document.getElementById('calc-age').value);
+                const gender = document.getElementById('calc-gender').value;
+                const weight = parseFloat(document.getElementById('calc-weight').value);
+                const heightCm = parseFloat(document.getElementById('calc-height').value);
+                const activity = parseFloat(document.getElementById('calc-activity').value);
+
+                const heightM = heightCm / 100;
+                const bmi = weight / (heightM * heightM);
+                let category = 'Normal Weight';
+                if (bmi < 18.5) category = 'Underweight';
+                else if (bmi < 25) category = 'Normal Weight';
+                else if (bmi < 30) category = 'Overweight';
+                else category = 'Obese';
+
+                // Mifflin-St Jeor BMR
+                const bmr = gender === 'male'
+                    ? (10 * weight) + (6.25 * heightCm) - (5 * age) + 5
+                    : (10 * weight) + (6.25 * heightCm) - (5 * age) - 161;
+                const tdee = Math.round(bmr * activity);
+
+                document.getElementById('bmi-value').textContent = bmi.toFixed(1);
+                document.getElementById('bmi-category').textContent = category;
+                document.getElementById('tdee-value').textContent = `${tdee.toLocaleString()} kcal/day`;
+
+                // Map BMI 15–40 to 10%–100% bar width
+                const percent = Math.min(100, Math.max(10, ((bmi - 15) / 25) * 100));
+                document.getElementById('bmi-bar').style.width = `${percent}%`;
+                showToast('BMI and daily calories updated!');
+            });
+
+            /* ---------- 8. WORKOUT TIMER / STOPWATCH ---------- */
+            let timerInterval = null;
+            let elapsedSeconds = 0;
+            let lapCount = 0;
+            const display = document.getElementById('stopwatch-display');
+            const lapList = document.getElementById('lap-list');
+            const lapCountEl = document.getElementById('lap-count');
+
+            function formatTime(totalSeconds) {
+                const hrs = String(Math.floor(totalSeconds / 3600)).padStart(2, '0');
+                const mins = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, '0');
+                const secs = String(totalSeconds % 60).padStart(2, '0');
+                return `${hrs}:${mins}:${secs}`;
+            }
+
+            document.getElementById('timer-start').addEventListener('click', () => {
+                if (timerInterval) return;
+                timerInterval = setInterval(() => {
+                    elapsedSeconds++;
+                    display.textContent = formatTime(elapsedSeconds);
+                }, 1000);
+            });
+
+            document.getElementById('timer-pause').addEventListener('click', () => {
+                clearInterval(timerInterval);
+                timerInterval = null;
+            });
+
+            document.getElementById('timer-reset').addEventListener('click', () => {
+                clearInterval(timerInterval);
+                timerInterval = null;
+                elapsedSeconds = 0;
+                lapCount = 0;
+                display.textContent = '00:00:00';
+                lapCountEl.textContent = '0 laps';
+                lapList.innerHTML = '<li class="text-xs text-blue-300/70 italic text-center py-3">Press "Lap" while running to log splits.</li>';
+            });
+
+            document.getElementById('timer-lap').addEventListener('click', () => {
+                if (elapsedSeconds === 0) return;
+                if (lapCount === 0) lapList.innerHTML = '';
+                lapCount++;
+                const li = document.createElement('li');
+                li.className = 'flex items-center justify-between px-3 py-1.5 rounded-lg bg-navy-900/70 border border-blue-500/15';
+                li.innerHTML = `<span class="text-skyaccent-400">Lap #${lapCount}</span><span>${formatTime(elapsedSeconds)}</span>`;
+                lapList.prepend(li);
+                lapCountEl.textContent = `${lapCount} ${lapCount === 1 ? 'lap' : 'laps'}`;
+            });
+
+            /* ---------- 9. PRICING BILLING TOGGLE ---------- */
+            const billMonthly = document.getElementById('bill-monthly');
+            const billAnnual = document.getElementById('bill-annual');
+            const priceAmounts = document.querySelectorAll('.price-amount');
+
+            billMonthly.addEventListener('click', () => {
+                billMonthly.className = 'px-5 py-2 rounded-xl text-sm font-bold bg-royal-600 text-white shadow transition-all';
+                billAnnual.className = 'px-5 py-2 rounded-xl text-sm font-bold text-slate-600 hover:text-navy-900 transition-all';
+                priceAmounts.forEach(el => el.textContent = el.dataset.monthly);
+            });
+
+            billAnnual.addEventListener('click', () => {
+                billAnnual.className = 'px-5 py-2 rounded-xl text-sm font-bold bg-royal-600 text-white shadow transition-all';
+                billMonthly.className = 'px-5 py-2 rounded-xl text-sm font-bold text-slate-600 hover:text-navy-900 transition-all';
+                priceAmounts.forEach(el => el.textContent = el.dataset.annual);
+            });
+
+            /* ---------- 10. FAQ ACCORDION ---------- */
+            document.querySelectorAll('.faq-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('i');
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+
+            /* ---------- 11. CONTACT & NEWSLETTER FORMS ---------- */
+            document.getElementById('contact-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                e.target.reset();
+                showToast('Message sent successfully! We will reply within 24 hours.');
+            });
+
+            document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                e.target.reset();
+                showToast('Subscribed to weekly MCG Training tips!');
+            });
+
+            /* ---------- 12. SCROLL REVEAL ANIMATION ---------- */
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        });
+    </script>
 </body>
 </html>
